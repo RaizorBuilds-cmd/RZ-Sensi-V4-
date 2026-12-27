@@ -1,4 +1,4 @@
-name: Android Build
+name: RZ Sensi V4
 
 on:
   push:
