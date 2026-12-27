@@ -1,0 +1,6 @@
+{
+  "name": "RZ Sensi V4",
+  "description": "Competitive shooter sensitivity, DPI, and log-buffer calculator with real Android device scanning and an extensive phone & tablet database.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

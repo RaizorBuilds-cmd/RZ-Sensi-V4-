@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">RZ Sensi V4</string>
+    <string name="app_version_label">v1.0.1</string>
+    <string name="brand_tagline">Easy Sensi · DPI · Crosshair · Games</string>
+    <string name="nav_scan_db">Devices</string>
+    <string name="nav_calculator">Calc</string>
+    <string name="nav_crosshair">Crosshair</string>
+    <string name="nav_launcher">Games</string>
+    <string name="cd_rz_logo">RZ Sensi V4 Logo</string>
+    <string name="cd_scan_action">Refresh active device</string>
+    <string name="cd_copy_report">Copy report to clipboard</string>
+    <string name="cd_share_report">Share tuning report</string>
+    <string name="cd_save_profile">Save tuning profile</string>
+    <string name="cd_clear_search">Clear search query</string>
+</resources>
